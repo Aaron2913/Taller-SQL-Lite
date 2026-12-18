@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyApplication3" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+    </style>
+
+    <style name="Theme.MyApplication3" parent="Base.Theme.MyApplication3" />
+
+    <!-- Tema exclusivo para la Splash Screen -->
+    <style name="Theme.MyApplication3.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/splashscreen</item>
+
+        <!-- Compatibilidad nativa con Android 12+ (API 31+) -->
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="s">@drawable/superman</item>
+        <item name="android:windowSplashScreenBackground" tools:targetApi="s">@android:color/black</item>
+    </style>
+</resources>

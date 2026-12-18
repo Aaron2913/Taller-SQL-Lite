@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mainEjercicio2"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    tools:context=".Ejercicio2Activity">
+
+    <!-- Título de la pantalla del Ejercicio 2 -->
+    <TextView
+        android:id="@+id/tvHeaderEj2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:text="Ejercicio 2: Tarjeta de Noticia (RelativeLayout)"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#009688"
+        android:layout_marginBottom="24dp" />
+
+
+    <RelativeLayout
+        android:id="@+id/cardNoticia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvHeaderEj2"
+        android:background="#FAFAFA"
+        android:elevation="4dp"
+        android:padding="16dp">
+
+        <!-- 1. Imagen de noticia a la izquierda -->
+        <ImageView
+            android:id="@+id/imgNoticia"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:contentDescription="Imagen de la noticia"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_news_photo" />
+
+        <TextView
+            android:id="@+id/tvTituloNoticia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_marginStart="12dp"
+            android:layout_toEndOf="@id/imgNoticia"
+            android:text="Nuevos avances en Inteligencia Artificial en la UTPL"
+            android:textColor="#212121"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvFechaNoticia"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvTituloNoticia"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="6dp"
+            android:layout_toEndOf="@id/imgNoticia"
+            android:text="📅 24 de Octubre de 2026"
+            android:textColor="#757575"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvAutorNoticia"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvFechaNoticia"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"
+            android:layout_toEndOf="@id/imgNoticia"
+            android:text="Por: Departamento de Comunicación"
+            android:textColor="#424242"
+            android:textSize="12sp"
+            android:textStyle="italic" />
+
+        <!-- 5. Botón "Leer más" -->
+        <Button
+            android:id="@+id/btnLeerMas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@id/imgNoticia"
+            android:layout_alignParentEnd="true"
+            android:text="Leer más"
+            android:textSize="12sp" />
+
+    </RelativeLayout>
+
+
+    <!-- Botón de regreso -->
+    <Button
+        android:id="@+id/btnVolverEj2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="16dp"
+        android:text="Volver al Menú" />
+
+</RelativeLayout>
